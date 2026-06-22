@@ -12,7 +12,7 @@ A web-based short-form video platform — a focused TikTok clone. Users sign in,
 - **Auth:** Firebase Authentication — **Google sign-in only**. Display name + profile picture sourced from the Google account.
 - **Database:** Cloud Firestore (metadata, social data, analytics counters).
 - **File storage:** Firebase Storage (video files + generated thumbnails).
-- **FYP ranking:** Computed **client-side** over a candidate pool fetched from Firestore (avoids Cloud Functions / paid Blaze plan for the MVP). *Default — revisit if scale demands server-side ranking.*
+- **FYP ranking:** Computed **client-side** over a candidate pool fetched from Firestore (avoids Cloud Functions / paid Blaze plan for the MVP). *Default — revisit if scale demands server-s/ide ranking.*
 
 ## 4. Core Features (MVP)
 
